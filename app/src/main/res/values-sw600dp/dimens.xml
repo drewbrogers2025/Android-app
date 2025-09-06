@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Large display dimensions for tablets and classroom displays -->
+    
+    <!-- Text sizes optimized for large displays -->
+    <dimen name="text_size_display">48sp</dimen>
+    <dimen name="text_size_headline">36sp</dimen>
+    <dimen name="text_size_title">28sp</dimen>
+    <dimen name="text_size_subtitle">24sp</dimen>
+    <dimen name="text_size_body">20sp</dimen>
+    <dimen name="text_size_caption">18sp</dimen>
+    
+    <!-- Touch targets optimized for large displays -->
+    <dimen name="touch_target_size">72dp</dimen>
+    <dimen name="button_height">80dp</dimen>
+    <dimen name="button_min_width">160dp</dimen>
+    
+    <!-- Spacing and margins -->
+    <dimen name="margin_small">16dp</dimen>
+    <dimen name="margin_medium">24dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+    <dimen name="margin_xlarge">48dp</dimen>
+    
+    <!-- Card and component sizes -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="file_icon_size">80dp</dimen>
+    
+    <!-- Scanner frame size for large displays -->
+    <dimen name="scanner_frame_size">400dp</dimen>
+    
+    <!-- Toolbar height for large displays -->
+    <dimen name="toolbar_height">96dp</dimen>
+</resources>

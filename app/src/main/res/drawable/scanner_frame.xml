@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Transparent center -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/scanner_frame" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    
+    <!-- Corner indicators -->
+    <item
+        android:left="0dp"
+        android:top="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="32dp"
+                android:height="4dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:left="0dp"
+        android:top="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="4dp"
+                android:height="32dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:right="0dp"
+        android:top="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="32dp"
+                android:height="4dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:right="0dp"
+        android:top="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="4dp"
+                android:height="32dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:left="0dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="32dp"
+                android:height="4dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:left="0dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="4dp"
+                android:height="32dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:right="0dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="32dp"
+                android:height="4dp" />
+        </shape>
+    </item>
+    
+    <item
+        android:right="0dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/scanner_corner" />
+            <size
+                android:width="4dp"
+                android:height="32dp" />
+        </shape>
+    </item>
+</layer-list>

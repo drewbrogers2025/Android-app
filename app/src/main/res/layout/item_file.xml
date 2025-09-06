@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:background="@drawable/rounded_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <!-- File Icon -->
+    <ImageView
+        android:id="@+id/file_icon"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center_vertical"
+        android:contentDescription="@string/file_type_unknown"
+        android:scaleType="centerInside"
+        tools:src="@drawable/ic_file_document"
+        tools:tint="@color/file_document" />
+
+    <!-- File Info Container -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- File Name -->
+        <TextView
+            android:id="@+id/file_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/classroom_on_surface"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="Important Document.pdf" />
+
+        <!-- File Type -->
+        <TextView
+            android:id="@+id/file_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/classroom_on_surface"
+            android:textSize="14sp"
+            tools:text="PDF Document" />
+
+        <!-- Modified Date -->
+        <TextView
+            android:id="@+id/file_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:alpha="0.7"
+            android:textColor="@color/classroom_on_surface"
+            android:textSize="12sp"
+            tools:text="Modified 2 hours ago" />
+
+    </LinearLayout>
+
+    <!-- File Size and More Button Container -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:orientation="vertical">
+
+        <!-- File Size -->
+        <TextView
+            android:id="@+id/file_size"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:alpha="0.8"
+            android:textColor="@color/classroom_on_surface"
+            android:textSize="14sp"
+            tools:text="2.5 MB" />
+
+        <!-- More Options Button -->
+        <ImageButton
+            android:id="@+id/btn_more"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:layout_marginTop="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="More options"
+            android:src="@drawable/ic_more_vert"
+            android:tint="@color/classroom_on_surface" />
+
+    </LinearLayout>
+
+</LinearLayout>

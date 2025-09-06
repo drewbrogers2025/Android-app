@@ -1,0 +1,40 @@
+<resources>
+    <!-- Legacy dimensions -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">176dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Default dimensions for standard displays -->
+
+    <!-- Text sizes -->
+    <dimen name="text_size_display">32sp</dimen>
+    <dimen name="text_size_headline">24sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_subtitle">18sp</dimen>
+    <dimen name="text_size_body">16sp</dimen>
+    <dimen name="text_size_caption">14sp</dimen>
+
+    <!-- Touch targets -->
+    <dimen name="touch_target_size">48dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_min_width">88dp</dimen>
+
+    <!-- Spacing and margins -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+
+    <!-- Card and component sizes -->
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="file_icon_size">48dp</dimen>
+
+    <!-- Scanner frame size -->
+    <dimen name="scanner_frame_size">300dp</dimen>
+
+    <!-- Toolbar height -->
+    <dimen name="toolbar_height">56dp</dimen>
+</resources>

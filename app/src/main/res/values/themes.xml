@@ -1,0 +1,78 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme optimized for large classroom displays -->
+    <style name="Theme.ClassroomFilePicker" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color - Professional blue for classroom environment -->
+        <item name="colorPrimary">@color/classroom_primary</item>
+        <item name="colorPrimaryVariant">@color/classroom_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color - Accent green for interactive elements -->
+        <item name="colorSecondary">@color/classroom_secondary</item>
+        <item name="colorSecondaryVariant">@color/classroom_secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Large display optimizations -->
+        <item name="android:textSize">18sp</item>
+        <item name="android:buttonStyle">@style/ClassroomButton</item>
+    </style>
+
+    <style name="Theme.ClassroomFilePicker.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="Theme.ClassroomFilePicker.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.ClassroomFilePicker.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <!-- Button style optimized for large displays and touch interaction -->
+    <style name="ClassroomButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:minWidth">@dimen/button_min_width</item>
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:paddingStart">@dimen/margin_medium</item>
+        <item name="android:paddingEnd">@dimen/margin_medium</item>
+        <item name="android:paddingTop">@dimen/margin_medium</item>
+        <item name="android:paddingBottom">@dimen/margin_medium</item>
+        <item name="cornerRadius">@dimen/card_corner_radius</item>
+    </style>
+
+    <!-- Text styles for large displays -->
+    <style name="ClassroomTitle" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="ClassroomSubtitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="ClassroomBody" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">@dimen/text_size_body</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <!-- High contrast styles for accessibility -->
+    <style name="ClassroomTitle.HighContrast">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ClassroomSubtitle.HighContrast">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ClassroomBody.HighContrast">
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- Missing theme styles for legacy layouts -->
+    <style name="Theme.MyApplication.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.MyApplication.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

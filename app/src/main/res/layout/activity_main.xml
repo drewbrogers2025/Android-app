@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/classroom_background"
+    tools:context=".MainActivity">
+
+    <!-- Top App Bar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:background="@color/classroom_primary"
+        android:elevation="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="@string/app_name"
+        app:titleTextAppearance="@style/ClassroomTitle"
+        app:titleTextColor="@color/classroom_on_primary" />
+
+    <!-- Main Content Area -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <!-- Welcome Section -->
+        <TextView
+            android:id="@+id/welcome_title"
+            style="@style/ClassroomTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Welcome to Classroom File Picker"
+            android:textColor="@color/classroom_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/welcome_subtitle"
+            style="@style/ClassroomSubtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Generate QR code for students or browse files directly"
+            android:textColor="@color/classroom_on_background"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/welcome_title" />
+
+        <!-- Generate QR Code Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_scan_qr"
+            style="@style/ClassroomButton"
+            android:layout_width="350dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="48dp"
+            android:backgroundTint="@color/classroom_secondary"
+            android:text="Generate QR Code"
+            android:textColor="@color/classroom_on_secondary"
+            android:textSize="20sp"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_qr_code"
+            app:iconGravity="start"
+            app:iconPadding="16dp"
+            app:iconSize="32dp"
+            app:iconTint="@color/classroom_on_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/welcome_subtitle" />
+
+        <!-- Browse Files Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_browse_files"
+            style="@style/ClassroomButton"
+            android:layout_width="350dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/classroom_primary"
+            android:text="Browse Files Directly"
+            android:textColor="@color/classroom_on_primary"
+            android:textSize="20sp"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_folder"
+            app:iconGravity="start"
+            app:iconPadding="16dp"
+            app:iconSize="32dp"
+            app:iconTint="@color/classroom_on_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btn_scan_qr" />
+
+        <!-- Status Text -->
+        <TextView
+            android:id="@+id/status_text"
+            style="@style/ClassroomBody"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center"
+            android:text="Generate QR code for students to scan with their phones, or browse files directly for teacher access"
+            android:textColor="@color/classroom_on_background"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btn_browse_files" />
+
+        <!-- Progress Indicator -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress_indicator"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/classroom_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/status_text"
+            app:trackColor="@color/classroom_primary_light" />
+
+        <!-- Help Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_help"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:minHeight="64dp"
+            android:text="@string/menu_help"
+            android:textColor="@color/classroom_primary"
+            android:textSize="18sp"
+            app:icon="@drawable/ic_help"
+            app:iconTint="@color/classroom_primary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
